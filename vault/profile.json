@@ -36,7 +36,7 @@
     {
       "title": "Software Engineer",
       "org": "Akrity Computing Pvt Ltd",
-      "tenure": "Nov 2021 – Nov 2023",
+      "tenure": "Nov 2021 – Oct 2023",
       "focus": "workflow automation, microservices, third-party integrations",
       "url": "https://akrity.com/"
     },
@@ -50,7 +50,7 @@
     {
       "title": "Developer",
       "org": "Capdice LLP",
-      "tenure": "June 2019 – June 2020",
+      "tenure": "June 2019 – May 2020",
       "focus": "full-stack web and mobile development",
       "url": "https://capdice.com/"
     }
@@ -75,13 +75,13 @@
     {
       "name": "Uber Fleet Platform",
       "architecture": "FastAPI + React + React Native",
-      "description": "PMV Uber application serving 2000+ vehicle fleet with ETL pipelines processing 15-20K trips daily, webhook infrastructure handling 30M+ records, and YOLOv11m-based vehicle inspection",
+      "description": "PMV fleet platform serving a 2K+ vehicle fleet, with ETL pipelines processing 15–20K trips daily, webhook ingestion of about 2M events a month, and YOLO11m-based vehicle inspection",
       "links": []
     },
     {
       "name": "Enterprise Workflow Engine",
       "architecture": "Node.js + MongoDB + React",
-      "description": "Configuration-driven automation system processing 10,000+ daily workflows with 800+ third-party integrations and 99.9% uptime",
+      "description": "Workflow and automation engine on a distributed microservices architecture, using 800+ application integrations and 10K+ actions with 99.9% uptime",
       "links": []
     },
     {
@@ -99,21 +99,27 @@
   ],
   "projects": [
     {
+      "name": "signet",
+      "status": "active",
+      "description": "A post-quantum authenticity layer for off-grid mesh networks. No servers, no accounts, no internet. (Rust)",
+      "url": "https://github.com/keshavashiya/signet"
+    },
+    {
       "name": "docify",
       "status": "active",
-      "description": "Your personal research assistant that remembers everything you've ever read (Python, 172★)",
+      "description": "Your personal research assistant that remembers everything you've ever read (Python)",
       "url": "https://github.com/keshavashiya/docify"
     },
     {
       "name": "brain",
       "status": "active",
-      "description": "Give your AI a hippocampus. A unified, local-first memory operating system (Rust, 34★)",
+      "description": "Give your AI a hippocampus. A unified, local-first memory operating system (Rust)",
       "url": "https://github.com/keshavashiya/brain"
     },
     {
       "name": "codesage",
       "status": "active",
-      "description": "Local-first CLI code intelligence tool with LangChain-powered RAG (Python, 9★)",
+      "description": "Local-first CLI code intelligence tool with LangChain-powered RAG (Python)",
       "url": "https://github.com/keshavashiya/codesage"
     },
     {
@@ -125,7 +131,7 @@
     {
       "name": "readinglist",
       "status": "active",
-      "description": "Automate, Curate, Share: Open Source Reading List Project (JavaScript, 6★)",
+      "description": "Automate, Curate, Share: Open Source Reading List Project (JavaScript)",
       "url": "https://github.com/keshavashiya/readinglist"
     },
     {
@@ -141,7 +147,7 @@
     "linkedin": "https://linkedin.com/in/keshavashiya",
     "twitter": "https://twitter.com/keshavashiya",
     "website": "https://github.com/keshavashiya",
-    "resume": "https://docs.google.com/document/d/1TylqIi6DqpCyvsFDweYk_kIKEE7HCDRx1r1_UqBx4jA/export?format=pdf",
+    "resume": "https://docs.google.com/document/d/1ud0bOYb2Imn2aBb-VXgMu-8WOva6awwF0T3MuNaLn5k/export?format=pdf",
     "meeting": "https://calendly.com/keshavashiya/30min"
   },
   "filesystem": {
